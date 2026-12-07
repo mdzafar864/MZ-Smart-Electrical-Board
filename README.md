@@ -281,7 +281,7 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the module design.
 
 ## License
 
-[MIT](LICENSE) © 2026 MZ Tech Solution
+[MIT](LICENSE) © 2026 MZ Tech Solutions
 
 ## Disclaimer
 
